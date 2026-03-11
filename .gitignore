@@ -1,0 +1,51 @@
+# Visual Studio temporary files
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+
+bin/
+obj/
+out/
+
+# Rider
+
+.idea/
+
+# VS Code
+
+.vscode/
+
+# Logs
+
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# NuGet
+
+*.nupkg
+packages/
+
+# ASP.NET Core
+
+appsettings.Development.json
+
+# Node modules (nếu project có frontend)
+
+node_modules/
+
+# Environment variables
+
+.env
+
+# Test results
+
+TestResults/

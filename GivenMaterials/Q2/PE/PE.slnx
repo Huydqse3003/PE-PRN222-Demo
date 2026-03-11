@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../../../p1.docx" />
+    <File Path="../detail.html" />
+    <File Path="../list.html" />
+  </Folder>
+  <Project Path="BusinessObject/BusinessObject.csproj" />
+  <Project Path="DataAccess/DataAccess.csproj" />
+  <Project Path="MVC/MVC.csproj" />
+  <Project Path="RazorPage/RazorPage.csproj" />
+</Solution>

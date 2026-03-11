@@ -1,0 +1,46 @@
+@page "{id:int}"
+@model RazorPage.Pages.Book.DetailsModel
+@{
+    ViewData["Title"] = "Book's Detail";
+}
+
+<div class="container">
+    <main role="main" class="pb-3">
+
+        <h2>Book's detail</h2>
+
+        @if (Model.Book != null)
+        {
+            <p><strong>BookId:</strong> <span id="span_bookId">@Model.Book.BookId</span> </p>
+            <p><strong>Title:</strong> <span id="span_title">@Model.Book.Title</span> </p>
+            <p><strong>Publication year:</strong> <span id="span_publicationYear">@Model.Book.PublicationYear</span> </p>
+
+            <h3>Authors:</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>AuthorId</th>
+                        <th>AuthorName</th>
+                        <th>BirthYear</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var author in Model.Book.Authors)
+                    {
+                        <tr>
+                            <td id="td_authorId_@author.AuthorId">@author.AuthorId</td>
+                            <td id="td_authorName_@author.AuthorId">@author.Name</td>
+                            <td id="td_birthYear_@author.AuthorId">@author.BirthYear</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p>Book not found.</p>
+        }
+
+        <a asp-page="./Index">Back to List</a>
+    </main>
+</div>
